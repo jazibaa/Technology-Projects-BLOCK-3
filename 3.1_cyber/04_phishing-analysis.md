@@ -47,7 +47,11 @@ Hover over the link in the email (or copy link) and inspect the URL.
 
 ### Screenshot
 
-(Add screenshot)
+<img width="1920" height="1439" alt="image" src="https://github.com/user-attachments/assets/5db9d23f-463b-42e2-a4f4-d5adb26f1a24" />
+
+<img width="1920" height="1439" alt="image" src="https://github.com/user-attachments/assets/9e25b941-fa29-4988-89f3-8fdeea96e410" />
+
+
 
 ### Questions
 
